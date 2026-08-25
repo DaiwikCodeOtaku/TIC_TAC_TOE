@@ -1,0 +1,37 @@
+*{
+  background-color: gray;
+}
+
+body {
+  background: gray;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;   /* centers horizontally + vertically */
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  border: 2px solid #333;
+  background: orange;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.square:hover {
+  background: orangered;
+}
+
+.square:active {
+  transform: scale(0.96);
+}
+
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 1px;
+}
