@@ -8,7 +8,21 @@ body {
   display: grid;
   place-items: center;   /* centers horizontally + vertically */
 }
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
 
+  background: linear-gradient(
+    90deg,
+    #00c6ff,
+    #7b2ff7,
+    #ff4ecd
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+} 
 .square {
   width: 100px;
   height: 100px;
